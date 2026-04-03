@@ -1,21 +1,249 @@
+@import "@fontsource/montserrat";
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+body {
+  font-family: 'Montserrat', Arial, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+/* header styles */
+.active-nav-item{
+border-bottom: 2px solid #00EEFF;
+color: #00EEFF;
+}
+
+.nav-item {
+  border-bottom: 2px solid transparent;
+
+  &:hover {
+    border-bottom: 2px solid #00EEFF;
+    color: #00EEFF;
   }
 }
 
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+/* banner section styles */
+.download-cv-btn {
+  border: 2px solid #00EEFF;
+  color: white;
+
+  &:hover {
+    background-color: #0be3f2;
+    color: #1F242D;
+  }
+
+  &:focus{
+    outline: none;
+    background-color: #00EEFF;
+    color: #1F242D;
+  }
+
+  &:active{
+    background-color: #00EEFF;
+    color: #1F242D;
+  }
+}
+
+.my-works-btn{
+  border: 2px solid #00EEFF;
+  color: white;
+
+  &:hover {
+    background-color: #0be3f2;
+    color: #1F242D;
+  }
+
+  &:focus{
+    background-color: #00EEFF;
+    color: #1F242D;
+  }
+
+  &:active{
+    background-color: #00EEFF;
+    color: #1F242D;
+  }
+}
+
+.social-icons-wrapper{
+  font-size: 16px;
+  color: #00d7b9;
+  border-bottom: 0;
+  font-family: 'Montserrat', Arial, sans-serif;
+}
+
+.social-icons {
+  width: 36px;
+  height: 36px;
+  /* background-color: #414245; */
+  background-color: #1F242D;
+}
+
+.social-icons:hover {
+  background-color: #606464;
+}
+
+/* aboutme section styles */
+.banner,
+.about-me,
+.my-skills,
+.my-services,
+.my-works,
+.contact-me {
+  padding-top: 80px;
+  padding-bottom: 40px;
+
+  @media screen and (min-width: 1400px){
+    padding: 60px calc((100vw - 1360px) / 2);
+  }
+
+  @media screen and (min-width: 1200px) and (max-width: 1400px) {
+    padding-left: 60px;
+    padding-right: 60px;
+  }
+
+  @media screen and (min-width: 992px) and (max-width: 1200px) {
+    padding-left: 36px;
+    padding-right: 36px;
+  }
+
+  @media screen and (min-width: 768px) and (max-width: 992px) {
+    padding-left: 44px;
+    padding-right: 44px;
+    padding-top: 65px;
+    padding-bottom: 65px;
+  }
+
+  @media screen and (max-width: 767px) {
+    padding-left: 44px;
+    padding-right: 44px;
+    padding-top: 50px;
+    padding-bottom: 50px;
+  }
+}
+
+.about-me-active-btn{
+  border-bottom: 2px solid #00EEFF;
+  color: #00EEFF;
+}
+
+.about-me-btn:hover{
+  border-bottom: 2px solid #00EEFF;
+  color: #00EEFF;
+}
+
+.about-me-btn:focus{
+  border-bottom: 2px solid #00EEFF;
+  color: #00EEFF;
+}
+
+.service-container {
+  transition: transform 0.3s ease;
+
+  &:hover {
+    background-color: #1F242DCC !important;
+
+    @media screen and (min-width: 768px) {
+      transform: scale(1.08);
+    }
+
+    .service-border {
+      border-color: rgb(221, 221, 221) !important;
+    }
+
+    .service-title {
+      color: #00EEFF !important;
+    }
+
+    .service-icon {
+      color: rgb(221, 221, 221) !important;
+    }
+  }
+}
+
+.header{
+  padding-left: 60px;
+  padding-right: 60px;
+
+  @media screen and (min-width: 1400px){
+    padding: 15px calc((100vw - 1360px) / 2);
+  }
+
+  @media screen and (min-width: 1200px) and (max-width: 1400px) {
+    padding-left: 60px;
+    padding-right: 60px;
+  }
+
+  @media screen and (min-width: 992px) and (max-width: 1200px) {
+    padding-left: 36px;
+    padding-right: 36px;
+  }
+
+  @media screen and (min-width: 768px) and (max-width: 992px) {
+    padding-left: 44px;
+    padding-right: 44px;
+  }
+
+  @media screen and (max-width: 767px) {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+}
+
+.footer{
+  padding-left: 60px;
+  padding-right: 60px;
+
+  @media screen and (min-width: 1400px){
+    padding: 15px calc((100vw - 1360px) / 2);
+  }
+
+  @media screen and (min-width: 1200px) and (max-width: 1400px) {
+    padding-left: 60px;
+    padding-right: 60px;
+  }
+
+  @media screen and (min-width: 992px) and (max-width: 1200px) {
+    padding-left: 36px;
+    padding-right: 55px;
+  }
+
+  @media screen and (min-width: 768px) and (max-width: 992px) {
+    padding-left: 44px;
+    padding-right: 55px;
+  }
+
+  @media screen and (min-width: 262px) and (max-width: 767px) {
+    padding-left: 18px;
+    padding-right: 55px;
+  }
+
+  @media screen and (max-width: 261px) {
+    padding-left: 18px;
+    padding-right: 43px;
+  }
+}
+
+.form-submit-btn{
+  background-color: #00EEFF;
+
+  &:hover{
+    background-color: #0be3f2;
+  }
+
+  &:focus{
+    background-color: #0be3f2;
+    outline: none;
+  }
+
+  &:active{
+    background-color: #0be3f2;
+  }
+}
+@media screen and (max-width: 312px) {
+  .banner-btn-container{
+    display: grid !important;
+    /* align-items: center; */
+    justify-items: center;
+  }
 }
